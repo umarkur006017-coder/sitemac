@@ -1,0 +1,132 @@
+body{
+    margin:0;
+    font-family: "Segoe UI", sans-serif;
+    background:#1c1f24;
+    color:#eaeaea;
+}
+
+/* HEADER */
+.topbar{
+    background:linear-gradient(90deg,#2c2f36,#3a3f47);
+    padding:25px;
+    border-bottom:4px solid #ff9800;
+}
+
+.title h1{
+    font-size:18px;
+    letter-spacing:3px;
+    color:#ff9800;
+}
+
+.title h2{
+    font-size:26px;
+    margin:5px 0;
+}
+
+.title p{
+    opacity:0.8;
+}
+
+/* LAYOUT */
+.layout{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+/* NAV */
+.nav{
+    width:240px;
+    background:#2a2e35;
+    border-radius:12px;
+    padding:15px;
+}
+
+.nav button{
+    width:100%;
+    margin:6px 0;
+    padding:12px;
+    border:none;
+    border-left:6px solid #ff9800;
+    background:#1f2329;
+    color:#fff;
+    text-align:left;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.nav button:hover{
+    background:#ff9800;
+    color:#000;
+}
+
+/* CONTENT PANEL */
+.panel{
+    flex:1;
+    background:#2a2e35;
+    border-radius:14px;
+    padding:25px;
+    box-shadow:0 0 0 2px #3f444d;
+    animation:fade 0.5s;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(15px)}
+    to{opacity:1; transform:translateY(0)}
+}
+
+h2{
+    color:#ff9800;
+}
+
+/* DIAGRAM */
+.diagram{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.component{
+    background:#1f2329;
+    border:2px solid #ff9800;
+    border-radius:10px;
+    padding:15px;
+    margin:10px;
+    width:180px;
+    text-align:center;
+}
+
+.component svg{
+    width:80px;
+    margin-bottom:10px;
+}
+
+.flow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.box{
+    background:#1f2329;
+    border:2px dashed #4caf50;
+    padding:15px 20px;
+    margin:10px;
+    border-radius:10px;
+}
+
+.arrow{
+    font-size:30px;
+    color:#4caf50;
+}
+
+footer{
+    text-align:center;
+    padding:12px;
+    background:#2a2e35;
+    border-top:3px solid #ff9800;
+}
